@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:03:30.242Z",
+  "generated_at": "2026-12-10T18:04:33.452Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -388,6 +388,69 @@
       "last_pushed_at": "2026-12-10T17:03:29.508Z",
       "language": "python",
       "lines": 14
+    },
+    "math:9": {
+      "kind": "math",
+      "id": "9",
+      "title": "Matrix Basics",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/9",
+      "path": "math/0009-matrix-basics",
+      "first_solved_at": "2026-11-26T02:47:04.837Z",
+      "last_pushed_at": "2026-11-26T02:47:04.837Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-11-26T15:05:56.663Z",
+      "last_pushed_at": "2026-11-26T15:05:56.663Z",
+      "language": "python",
+      "lines": 12
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-11-26T15:21:36.440Z",
+      "last_pushed_at": "2026-11-26T15:21:36.440Z",
+      "language": "python",
+      "lines": 12
+    },
+    "intuition:score-every-movie": {
+      "kind": "intuition",
+      "id": "score-every-movie",
+      "title": "Score every movie at once",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/score-every-movie",
+      "path": "intuition/score-every-movie-score-every-movie-at-once",
+      "first_solved_at": "2026-11-26T21:19:27.823Z",
+      "last_pushed_at": "2026-11-26T21:19:27.823Z",
+      "language": "python",
+      "lines": 16
+    },
+    "intuition:every-user-every-movie": {
+      "kind": "intuition",
+      "id": "every-user-every-movie",
+      "title": "Every user, every movie",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/every-user-every-movie",
+      "path": "intuition/every-user-every-movie-every-user-every-movie",
+      "first_solved_at": "2026-11-26T22:39:00.876Z",
+      "last_pushed_at": "2026-11-26T22:39:00.876Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
