@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**45** solved · 28 problems · 0 labs · 6 math · 11 intuition
+**47** solved · 30 problems · 0 labs · 6 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -17,9 +17,11 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-12-06 | [solution](problems/1108-average-per-group) |
 | [Bin a Numeric Column into Labelled Groups](https://www.deep-ml.com/problems/2326) | easy | 2026-12-10 | [solution](problems/2326-bin-a-numeric-column-into-labelled-groups) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-11-28 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
+| [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-11-29 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Coefficient of Variation per Group with Small-Sample Correction](https://www.deep-ml.com/problems/2236) | easy | 2026-12-04 | [solution](problems/2236-coefficient-of-variation-per-group-with-small-sample-correction) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-12-06 | [solution](problems/1107-count-rows-per-group) |
 | [Count Values and Build a Two-Way Table](https://www.deep-ml.com/problems/2329) | easy | 2026-12-04 | [solution](problems/2329-count-values-and-build-a-two-way-table) |
+| [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-11-29 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Descriptive Statistics Calculator](https://www.deep-ml.com/problems/78) | easy | 2026-12-02 | [solution](problems/0078-descriptive-statistics-calculator) |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-11-27 | [solution](problems/0083-dot-product-calculator) |
 | [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-12-06 | [solution](problems/1103-filter-rows-with-where) |
