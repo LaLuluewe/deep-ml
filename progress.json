@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:04:42.740Z",
+  "generated_at": "2026-12-10T18:04:45.520Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -599,6 +599,32 @@
       "last_pushed_at": "2026-11-29T23:22:39.368Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-11-30T15:49:57.603Z",
+      "last_pushed_at": "2026-11-30T15:49:57.603Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:1141": {
+      "kind": "problem",
+      "id": "1141",
+      "title": "Count Words Appearing Exactly Once in Each of Two Lists",
+      "difficulty": "easy",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1141",
+      "path": "problems/1141-count-words-appearing-exactly-once-in-each-of-two-lists",
+      "first_solved_at": "2026-11-30T18:39:53.655Z",
+      "last_pushed_at": "2026-11-30T18:39:53.655Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
