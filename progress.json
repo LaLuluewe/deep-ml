@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:40:19.744Z",
+  "generated_at": "2026-12-02T21:40:57.385Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -125,7 +125,7 @@
       "url": "https://www.deep-ml.com/problems/2321",
       "path": "problems/2321-sort-a-table-and-take-the-top-rows-per-group",
       "first_solved_at": "2026-12-02T21:40:19.036Z",
-      "last_pushed_at": "2026-12-02T21:40:19.036Z",
+      "last_pushed_at": "2026-12-02T21:40:56.732Z",
       "language": "python",
       "lines": 17
     }
