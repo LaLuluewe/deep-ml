@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**49** solved · 32 problems · 0 labs · 6 math · 11 intuition
+**52** solved · 35 problems · 0 labs · 6 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -18,6 +18,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bin a Numeric Column into Labelled Groups](https://www.deep-ml.com/problems/2326) | easy | 2026-12-10 | [solution](problems/2326-bin-a-numeric-column-into-labelled-groups) |
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-11-28 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-11-29 | [solution](problems/0004-calculate-mean-by-row-or-column) |
+| [Calculate Number of Parameters in Neural Network](https://www.deep-ml.com/problems/371) | easy | 2026-12-04 | [solution](problems/0371-calculate-number-of-parameters-in-neural-network) |
 | [Coefficient of Variation per Group with Small-Sample Correction](https://www.deep-ml.com/problems/2236) | easy | 2026-12-04 | [solution](problems/2236-coefficient-of-variation-per-group-with-small-sample-correction) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-12-06 | [solution](problems/1107-count-rows-per-group) |
 | [Count Values and Build a Two-Way Table](https://www.deep-ml.com/problems/2329) | easy | 2026-12-04 | [solution](problems/2329-count-values-and-build-a-two-way-table) |
@@ -35,6 +36,8 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-06 | [solution](problems/1101-select-all-rows) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-02 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
 | [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-06 | [solution](problems/1102-select-specific-columns) |
+| [Sigmoid Activation Function Understanding](https://www.deep-ml.com/problems/22) | easy | 2026-12-04 | [solution](problems/0022-sigmoid-activation-function-understanding) |
+| [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-04 | [solution](problems/0024-single-neuron) |
 | [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-02 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-12-06 | [solution](problems/1104-sort-results-with-order-by) |
 | [Top N with LIMIT](https://www.deep-ml.com/problems/1106) | easy | 2026-12-06 | [solution](problems/1106-top-n-with-limit) |

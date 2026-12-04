@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:04:45.520Z",
+  "generated_at": "2026-12-10T18:04:48.213Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -625,6 +625,45 @@
       "last_pushed_at": "2026-11-30T18:39:53.655Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:22": {
+      "kind": "problem",
+      "id": "22",
+      "title": "Sigmoid Activation Function Understanding",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/22",
+      "path": "problems/0022-sigmoid-activation-function-understanding",
+      "first_solved_at": "2026-12-04T20:51:15.986Z",
+      "last_pushed_at": "2026-12-04T20:51:15.986Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:24": {
+      "kind": "problem",
+      "id": "24",
+      "title": "Single Neuron",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/24",
+      "path": "problems/0024-single-neuron",
+      "first_solved_at": "2026-12-04T21:27:56.150Z",
+      "last_pushed_at": "2026-12-04T21:27:56.150Z",
+      "language": "python",
+      "lines": 27
+    },
+    "problem:371": {
+      "kind": "problem",
+      "id": "371",
+      "title": "Calculate Number of Parameters in Neural Network",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/371",
+      "path": "problems/0371-calculate-number-of-parameters-in-neural-network",
+      "first_solved_at": "2026-12-04T22:59:36.037Z",
+      "last_pushed_at": "2026-12-04T22:59:36.037Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
