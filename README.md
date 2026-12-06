@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**18** solved · 13 problems · 0 labs · 1 math · 4 intuition
+**19** solved · 14 problems · 0 labs · 1 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -22,6 +22,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-03 | [solution](problems/0003-reshape-matrix) |
 | [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-12-06 | [solution](problems/1101-select-all-rows) |
 | [Select Rows and Columns with Boolean Masks](https://www.deep-ml.com/problems/2320) | easy | 2026-12-02 | [solution](problems/2320-select-rows-and-columns-with-boolean-masks) |
+| [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-12-06 | [solution](problems/1102-select-specific-columns) |
 | [Sort a Table and Take the Top Rows per Group](https://www.deep-ml.com/problems/2321) | easy | 2026-12-02 | [solution](problems/2321-sort-a-table-and-take-the-top-rows-per-group) |
 | [Top-K Largest Elements in a List](https://www.deep-ml.com/problems/1137) | easy | 2026-12-01 | [solution](problems/1137-top-k-largest-elements-in-a-list) |
 | [Filter, Group, and Aggregate a DataFrame (Top-10 by Metric)](https://www.deep-ml.com/problems/1127) | medium | 2026-12-04 | [solution](problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric) |
