@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:47:06.404Z",
+  "generated_at": "2026-12-07T16:39:37.912Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -323,6 +323,19 @@
       "last_pushed_at": "2026-12-06T17:47:05.861Z",
       "language": "sql",
       "lines": 4
+    },
+    "problem:1160": {
+      "kind": "problem",
+      "id": "1160",
+      "title": "Valid Palindrome II (Delete At Most One Char)",
+      "difficulty": "easy",
+      "category": "Algorithms",
+      "url": "https://www.deep-ml.com/problems/1160",
+      "path": "problems/1160-valid-palindrome-ii-delete-at-most-one-char",
+      "first_solved_at": "2026-12-07T16:39:37.070Z",
+      "last_pushed_at": "2026-12-07T16:39:37.070Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
