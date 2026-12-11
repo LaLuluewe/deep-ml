@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**55** solved · 38 problems · 0 labs · 6 math · 11 intuition
+**56** solved · 39 problems · 0 labs · 6 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -19,6 +19,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate 2x2 Matrix Inverse](https://www.deep-ml.com/problems/8) | easy | 2026-11-28 | [solution](problems/0008-calculate-2x2-matrix-inverse) |
 | [Calculate Mean by Row or Column](https://www.deep-ml.com/problems/4) | easy | 2026-11-29 | [solution](problems/0004-calculate-mean-by-row-or-column) |
 | [Calculate Number of Parameters in Neural Network](https://www.deep-ml.com/problems/371) | easy | 2026-12-04 | [solution](problems/0371-calculate-number-of-parameters-in-neural-network) |
+| [Check Linear Independence of Vectors](https://www.deep-ml.com/problems/331) | easy | 2026-12-11 | [solution](problems/0331-check-linear-independence-of-vectors) |
 | [Coefficient of Variation per Group with Small-Sample Correction](https://www.deep-ml.com/problems/2236) | easy | 2026-12-04 | [solution](problems/2236-coefficient-of-variation-per-group-with-small-sample-correction) |
 | [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-12-06 | [solution](problems/1107-count-rows-per-group) |
 | [Count Values and Build a Two-Way Table](https://www.deep-ml.com/problems/2329) | easy | 2026-12-04 | [solution](problems/2329-count-values-and-build-a-two-way-table) |
