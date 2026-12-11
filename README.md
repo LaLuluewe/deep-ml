@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**56** solved · 39 problems · 0 labs · 6 math · 11 intuition
+**57** solved · 40 problems · 0 labs · 6 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -32,6 +32,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [First N Fibonacci Numbers](https://www.deep-ml.com/problems/1151) | easy | 2026-12-05 | [solution](problems/1151-first-n-fibonacci-numbers) |
 | [Implement ReLU Activation Function](https://www.deep-ml.com/problems/42) | easy | 2026-12-06 | [solution](problems/0042-implement-relu-activation-function) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-11-27 | [solution](problems/0001-matrix-vector-dot-product) |
+| [Random Rotation Matrix and a Rotation Layer](https://www.deep-ml.com/problems/1190) | easy | 2026-12-11 | [solution](problems/1190-random-rotation-matrix-and-a-rotation-layer) |
 | [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-12-06 | [solution](problems/1105-remove-duplicates-with-distinct) |
 | [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2026-12-03 | [solution](problems/0003-reshape-matrix) |
 | [Run the Digit Network Forward](https://www.deep-ml.com/problems/1994) | easy | 2026-12-06 | [solution](problems/1994-run-the-digit-network-forward) |
