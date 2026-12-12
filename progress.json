@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:28:01.136Z",
+  "generated_at": "2026-12-12T17:13:54.105Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -729,6 +729,19 @@
       "last_pushed_at": "2026-12-11T22:28:00.554Z",
       "language": "python",
       "lines": 29
+    },
+    "problem:1086": {
+      "kind": "problem",
+      "id": "1086",
+      "title": "Add Two Numbers as Linked Lists",
+      "difficulty": "easy",
+      "category": "Data Structures",
+      "url": "https://www.deep-ml.com/problems/1086",
+      "path": "problems/1086-add-two-numbers-as-linked-lists",
+      "first_solved_at": "2026-12-12T17:13:53.457Z",
+      "last_pushed_at": "2026-12-12T17:13:53.457Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
