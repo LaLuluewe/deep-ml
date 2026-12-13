@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:14:08.155Z",
+  "generated_at": "2026-12-13T16:34:51.635Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -794,6 +794,19 @@
       "last_pushed_at": "2026-12-12T23:14:07.618Z",
       "language": "sql",
       "lines": 6
+    },
+    "problem:93": {
+      "kind": "problem",
+      "id": "93",
+      "title": "Calculate Mean Absolute Error (MAE)",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/93",
+      "path": "problems/0093-calculate-mean-absolute-error-mae",
+      "first_solved_at": "2026-12-13T16:34:51.027Z",
+      "last_pushed_at": "2026-12-13T16:34:51.027Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }
