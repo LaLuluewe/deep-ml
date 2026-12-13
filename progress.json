@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:50:36.481Z",
+  "generated_at": "2026-12-13T19:48:06.325Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -818,6 +818,19 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-13T17:50:35.887Z",
       "last_pushed_at": "2026-12-13T17:50:35.887Z"
+    },
+    "problem:2325": {
+      "kind": "problem",
+      "id": "2325",
+      "title": "Clean a Text Column",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/2325",
+      "path": "problems/2325-clean-a-text-column",
+      "first_solved_at": "2026-12-13T19:48:05.527Z",
+      "last_pushed_at": "2026-12-13T19:48:05.527Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
