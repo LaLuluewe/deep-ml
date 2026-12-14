@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:21:46.767Z",
+  "generated_at": "2026-12-14T01:24:12.694Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -853,6 +853,17 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-14T01:21:45.966Z",
       "last_pushed_at": "2026-12-14T01:21:45.966Z"
+    },
+    "math:19": {
+      "kind": "math",
+      "id": "19",
+      "title": "Probability Fundamentals",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/19",
+      "path": "math/0019-probability-fundamentals",
+      "first_solved_at": "2026-12-14T01:24:11.396Z",
+      "last_pushed_at": "2026-12-14T01:24:11.396Z"
     }
   }
 }
