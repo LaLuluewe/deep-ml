@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:33:08.120Z",
+  "generated_at": "2026-12-15T18:53:34.580Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -912,6 +912,19 @@
       "path": "math/0046-the-four-fundamental-subspaces",
       "first_solved_at": "2026-12-15T16:33:07.246Z",
       "last_pushed_at": "2026-12-15T16:33:07.246Z"
+    },
+    "problem:48": {
+      "kind": "problem",
+      "id": "48",
+      "title": "Implement Reduced Row Echelon Form (RREF) Function",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/48",
+      "path": "problems/0048-implement-reduced-row-echelon-form-rref-function",
+      "first_solved_at": "2026-12-15T18:53:33.692Z",
+      "last_pushed_at": "2026-12-15T18:53:33.692Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
