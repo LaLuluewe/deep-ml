@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:25:46.958Z",
+  "generated_at": "2026-12-15T16:33:08.120Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -901,6 +901,17 @@
       "last_pushed_at": "2026-12-14T23:25:46.392Z",
       "language": "python",
       "lines": 38
+    },
+    "math:46": {
+      "kind": "math",
+      "id": "46",
+      "title": "The Four Fundamental Subspaces",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/46",
+      "path": "math/0046-the-four-fundamental-subspaces",
+      "first_solved_at": "2026-12-15T16:33:07.246Z",
+      "last_pushed_at": "2026-12-15T16:33:07.246Z"
     }
   }
 }
