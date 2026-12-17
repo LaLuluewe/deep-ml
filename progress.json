@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:31:04.302Z",
+  "generated_at": "2026-12-17T20:09:38.975Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1014,6 +1014,45 @@
       "last_pushed_at": "2026-12-17T01:31:03.689Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:6": {
+      "kind": "problem",
+      "id": "6",
+      "title": "Calculate Eigenvalues of a Matrix",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/6",
+      "path": "problems/0006-calculate-eigenvalues-of-a-matrix",
+      "first_solved_at": "2026-12-17T16:40:53.612Z",
+      "last_pushed_at": "2026-12-17T16:40:53.612Z",
+      "language": "python",
+      "lines": 19
+    },
+    "problem:2852": {
+      "kind": "problem",
+      "id": "2852",
+      "title": "Matrix Powers Through the Eigenbasis",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2852",
+      "path": "problems/2852-matrix-powers-through-the-eigenbasis",
+      "first_solved_at": "2026-12-17T18:50:37.717Z",
+      "last_pushed_at": "2026-12-17T18:50:37.717Z",
+      "language": "python",
+      "lines": 87
+    },
+    "problem:195": {
+      "kind": "problem",
+      "id": "195",
+      "title": "Matrix Determinant & Trace",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/195",
+      "path": "problems/0195-matrix-determinant-trace",
+      "first_solved_at": "2026-12-17T20:09:16.855Z",
+      "last_pushed_at": "2026-12-17T20:09:16.855Z",
+      "language": "python",
+      "lines": 64
     }
   }
 }
