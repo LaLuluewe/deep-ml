@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**99** solved · 58 problems · 0 labs · 22 math · 19 intuition
+**101** solved · 60 problems · 0 labs · 22 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -62,6 +62,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-10 | [solution](problems/0121-vector-element-wise-sum) |
 | [Your first JOIN](https://www.deep-ml.com/problems/1109) | easy | 2026-12-08 | [solution](problems/1109-your-first-join) |
 | [Calculate Eigenvalues of a Matrix](https://www.deep-ml.com/problems/6) | medium | 2026-12-17 | [solution](problems/0006-calculate-eigenvalues-of-a-matrix) |
+| [Compute Orthonormal Basis for 2D Vectors](https://www.deep-ml.com/problems/117) | medium | 2026-12-18 | [solution](problems/0117-compute-orthonormal-basis-for-2d-vectors) |
 | [Compute the Null Space (Kernel) of a Matrix](https://www.deep-ml.com/problems/330) | medium | 2026-12-16 | [solution](problems/0330-compute-the-null-space-kernel-of-a-matrix) |
 | [Filter, Group, and Aggregate a DataFrame (Top-10 by Metric)](https://www.deep-ml.com/problems/1127) | medium | 2026-12-04 | [solution](problems/1127-filter-group-and-aggregate-a-dataframe-top-10-by-metric) |
 | [Find the column space of a matrix](https://www.deep-ml.com/problems/68) | medium | 2026-12-15 | [solution](problems/0068-find-the-column-space-of-a-matrix) |
@@ -70,6 +71,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Powers Through the Eigenbasis](https://www.deep-ml.com/problems/2852) | medium | 2026-12-17 | [solution](problems/2852-matrix-powers-through-the-eigenbasis) |
 | [Matrix Rank](https://www.deep-ml.com/problems/329) | medium | 2026-12-14 | [solution](problems/0329-matrix-rank) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-11-27 | [solution](problems/0009-matrix-times-matrix) |
+| [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-12-18 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
 
 ## Math
 

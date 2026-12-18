@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:57:58.110Z",
+  "generated_at": "2026-12-28T00:04:45.012Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1243,6 +1243,32 @@
       "path": "math/0073-standard-error-and-the-sampling-distribution-of-an-estimator",
       "first_solved_at": "2026-12-27T23:57:57.550Z",
       "last_pushed_at": "2026-12-27T23:57:57.550Z"
+    },
+    "problem:119": {
+      "kind": "problem",
+      "id": "119",
+      "title": "Solve System of Linear Equations Using Cramer's Rule",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/119",
+      "path": "problems/0119-solve-system-of-linear-equations-using-cramer-s-rule",
+      "first_solved_at": "2026-12-18T16:43:19.367Z",
+      "last_pushed_at": "2026-12-18T16:43:19.367Z",
+      "language": "python",
+      "lines": 66
+    },
+    "problem:117": {
+      "kind": "problem",
+      "id": "117",
+      "title": "Compute Orthonormal Basis for 2D Vectors",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/117",
+      "path": "problems/0117-compute-orthonormal-basis-for-2d-vectors",
+      "first_solved_at": "2026-12-18T17:36:11.811Z",
+      "last_pushed_at": "2026-12-18T17:36:11.811Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
