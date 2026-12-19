@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:57:53.097Z",
+  "generated_at": "2026-12-19T15:38:15.259Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1064,6 +1064,19 @@
       "path": "problems/0118-compute-the-cross-product-of-two-3d-vectors",
       "first_solved_at": "2026-12-18T15:48:17.420Z",
       "last_pushed_at": "2026-12-18T15:48:17.420Z",
+      "language": "python",
+      "lines": 14
+    },
+    "intuition:average-growth": {
+      "kind": "intuition",
+      "id": "average-growth",
+      "title": "Average growth",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/average-growth",
+      "path": "intuition/average-growth-average-growth",
+      "first_solved_at": "2026-12-19T15:38:14.680Z",
+      "last_pushed_at": "2026-12-19T15:38:14.680Z",
       "language": "python",
       "lines": 14
     }
