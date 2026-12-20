@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:11:10.254Z",
+  "generated_at": "2026-12-20T18:33:09.358Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1090,6 +1090,19 @@
       "path": "math/0626-average-speed-over-laps-the-harmonic-mean-and-the-impossible-target",
       "first_solved_at": "2026-12-20T18:11:09.501Z",
       "last_pushed_at": "2026-12-20T18:11:09.501Z"
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-12-20T18:33:06.422Z",
+      "last_pushed_at": "2026-12-20T18:33:06.422Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
