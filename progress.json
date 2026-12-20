@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:38:15.259Z",
+  "generated_at": "2026-12-20T18:11:10.254Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1079,6 +1079,17 @@
       "last_pushed_at": "2026-12-19T15:38:14.680Z",
       "language": "python",
       "lines": 14
+    },
+    "math:626": {
+      "kind": "math",
+      "id": "626",
+      "title": "Average Speed Over Laps: The Harmonic Mean and the Impossible Target",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/626",
+      "path": "math/0626-average-speed-over-laps-the-harmonic-mean-and-the-impossible-target",
+      "first_solved_at": "2026-12-20T18:11:09.501Z",
+      "last_pushed_at": "2026-12-20T18:11:09.501Z"
     }
   }
 }
