@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:33:09.358Z",
+  "generated_at": "2026-12-21T15:22:53.503Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1101,6 +1101,19 @@
       "path": "intuition/how-wrong-how-wrong-is-the-forecast",
       "first_solved_at": "2026-12-20T18:33:06.422Z",
       "last_pushed_at": "2026-12-20T18:33:06.422Z",
+      "language": "python",
+      "lines": 17
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2026-12-21T15:22:52.881Z",
+      "last_pushed_at": "2026-12-21T15:22:52.881Z",
       "language": "python",
       "lines": 17
     }
