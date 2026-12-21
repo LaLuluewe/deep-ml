@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:04:45.012Z",
+  "generated_at": "2026-12-28T00:04:47.433Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1269,6 +1269,32 @@
       "last_pushed_at": "2026-12-18T17:36:11.811Z",
       "language": "python",
       "lines": 33
+    },
+    "problem:92": {
+      "kind": "problem",
+      "id": "92",
+      "title": "Linear Regression - Power Grid Optimization",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/92",
+      "path": "problems/0092-linear-regression-power-grid-optimization",
+      "first_solved_at": "2026-12-21T18:14:56.100Z",
+      "last_pushed_at": "2026-12-21T18:14:56.100Z",
+      "language": "python",
+      "lines": 47
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-12-21T22:11:21.402Z",
+      "last_pushed_at": "2026-12-21T22:11:21.402Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
