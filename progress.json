@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:04:47.433Z",
+  "generated_at": "2026-12-28T00:04:49.632Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1295,6 +1295,32 @@
       "last_pushed_at": "2026-12-21T22:11:21.402Z",
       "language": "python",
       "lines": 43
+    },
+    "problem:184": {
+      "kind": "problem",
+      "id": "184",
+      "title": "Empirical Probability Mass Function (PMF)",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/184",
+      "path": "problems/0184-empirical-probability-mass-function-pmf",
+      "first_solved_at": "2026-12-24T17:12:45.203Z",
+      "last_pushed_at": "2026-12-24T17:12:45.203Z",
+      "language": "python",
+      "lines": 16
+    },
+    "problem:1130": {
+      "kind": "problem",
+      "id": "1130",
+      "title": "Generate Normal Samples and Compute Histogram Counts",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1130",
+      "path": "problems/1130-generate-normal-samples-and-compute-histogram-counts",
+      "first_solved_at": "2026-12-24T18:12:16.596Z",
+      "last_pushed_at": "2026-12-24T18:12:16.596Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
