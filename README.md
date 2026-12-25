@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**105** solved · 64 problems · 0 labs · 22 math · 19 intuition
+**106** solved · 65 problems · 0 labs · 22 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -75,6 +75,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Matrix Powers Through the Eigenbasis](https://www.deep-ml.com/problems/2852) | medium | 2026-12-17 | [solution](problems/2852-matrix-powers-through-the-eigenbasis) |
 | [Matrix Rank](https://www.deep-ml.com/problems/329) | medium | 2026-12-14 | [solution](problems/0329-matrix-rank) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-11-27 | [solution](problems/0009-matrix-times-matrix) |
+| [Online Mean and Variance with Welford's Algorithm](https://www.deep-ml.com/problems/1144) | medium | 2026-12-25 | [solution](problems/1144-online-mean-and-variance-with-welford-s-algorithm) |
 | [Solve System of Linear Equations Using Cramer's Rule](https://www.deep-ml.com/problems/119) | medium | 2026-12-18 | [solution](problems/0119-solve-system-of-linear-equations-using-cramer-s-rule) |
 
 ## Math
