@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**96** solved · 58 problems · 0 labs · 19 math · 19 intuition
+**97** solved · 58 problems · 0 labs · 20 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -94,6 +94,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Solving Linear Systems](https://www.deep-ml.com/math-problems/13) | medium | 2026-12-14 | [solution](math/0013-solving-linear-systems) |
 | [The Four Fundamental Subspaces](https://www.deep-ml.com/math-problems/46) | medium | 2026-12-15 | [solution](math/0046-the-four-fundamental-subspaces) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-12-10 | [solution](math/0008-vector-norms-and-linear-independence) |
+| [Probabilistic Models](https://www.deep-ml.com/math-problems/29) | hard | 2026-12-26 | [solution](math/0029-probabilistic-models) |
 
 ## Intuition
 
