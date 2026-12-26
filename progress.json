@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:04:51.811Z",
+  "generated_at": "2026-12-28T00:04:54.898Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1334,6 +1334,32 @@
       "last_pushed_at": "2026-12-25T23:12:01.834Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:168": {
+      "kind": "problem",
+      "id": "168",
+      "title": "Calculate Conditional Probability from Data",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/168",
+      "path": "problems/0168-calculate-conditional-probability-from-data",
+      "first_solved_at": "2026-12-26T18:22:36.640Z",
+      "last_pushed_at": "2026-12-26T18:22:36.640Z",
+      "language": "python",
+      "lines": 37
+    },
+    "problem:180": {
+      "kind": "problem",
+      "id": "180",
+      "title": "Conditional Probability from Joint Distribution",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/180",
+      "path": "problems/0180-conditional-probability-from-joint-distribution",
+      "first_solved_at": "2026-12-26T19:04:55.758Z",
+      "last_pushed_at": "2026-12-26T19:04:55.758Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
