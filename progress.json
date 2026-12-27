@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:45:01.464Z",
+  "generated_at": "2026-12-27T23:00:43.127Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1221,6 +1221,17 @@
       "path": "math/0029-probabilistic-models",
       "first_solved_at": "2026-12-26T18:45:00.883Z",
       "last_pushed_at": "2026-12-26T18:45:00.883Z"
+    },
+    "math:74": {
+      "kind": "math",
+      "id": "74",
+      "title": "Properties of Estimators: Bias, Consistency, Efficiency",
+      "difficulty": "hard",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/74",
+      "path": "math/0074-properties-of-estimators-bias-consistency-efficiency",
+      "first_solved_at": "2026-12-27T23:00:42.512Z",
+      "last_pushed_at": "2026-12-27T23:00:42.512Z"
     }
   }
 }
