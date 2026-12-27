@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:04:54.898Z",
+  "generated_at": "2026-12-28T00:04:57.117Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1360,6 +1360,19 @@
       "last_pushed_at": "2026-12-26T19:04:55.758Z",
       "language": "python",
       "lines": 26
+    },
+    "problem:342": {
+      "kind": "problem",
+      "id": "342",
+      "title": "Demonstrate Law of Large Numbers with Sampling",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/342",
+      "path": "problems/0342-demonstrate-law-of-large-numbers-with-sampling",
+      "first_solved_at": "2026-12-27T22:07:00.455Z",
+      "last_pushed_at": "2026-12-27T22:07:00.455Z",
+      "language": "python",
+      "lines": 28
     }
   }
 }
