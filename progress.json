@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:04:57.117Z",
+  "generated_at": "2026-12-28T00:52:27.803Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1373,6 +1373,17 @@
       "last_pushed_at": "2026-12-27T22:07:00.455Z",
       "language": "python",
       "lines": 28
+    },
+    "math:662": {
+      "kind": "math",
+      "id": "662",
+      "title": "Eval Noise: The Standard Error of a Benchmark Score and of a Gap",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/662",
+      "path": "math/0662-eval-noise-the-standard-error-of-a-benchmark-score-and-of-a-gap",
+      "first_solved_at": "2026-12-28T00:52:27.284Z",
+      "last_pushed_at": "2026-12-28T00:52:27.284Z"
     }
   }
 }
