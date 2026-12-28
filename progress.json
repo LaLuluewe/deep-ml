@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:00:35.601Z",
+  "generated_at": "2026-12-28T17:50:34.589Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1395,6 +1395,17 @@
       "path": "math/0081-the-bootstrap-a-standard-error-without-a-formula",
       "first_solved_at": "2026-12-28T01:00:34.436Z",
       "last_pushed_at": "2026-12-28T01:00:34.436Z"
+    },
+    "math:27": {
+      "kind": "math",
+      "id": "27",
+      "title": "Statistical Inference",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/27",
+      "path": "math/0027-statistical-inference",
+      "first_solved_at": "2026-12-28T17:50:33.883Z",
+      "last_pushed_at": "2026-12-28T17:50:33.883Z"
     }
   }
 }
