@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:50:34.589Z",
+  "generated_at": "2026-12-29T21:04:08.603Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1406,6 +1406,19 @@
       "path": "math/0027-statistical-inference",
       "first_solved_at": "2026-12-28T17:50:33.883Z",
       "last_pushed_at": "2026-12-28T17:50:33.883Z"
+    },
+    "intuition:grade-a-spam-filter": {
+      "kind": "intuition",
+      "id": "grade-a-spam-filter",
+      "title": "Grade a spam filter",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/grade-a-spam-filter",
+      "path": "intuition/grade-a-spam-filter-grade-a-spam-filter",
+      "first_solved_at": "2026-12-29T21:04:07.867Z",
+      "last_pushed_at": "2026-12-29T21:04:07.867Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
