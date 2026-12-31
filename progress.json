@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:04:08.603Z",
+  "generated_at": "2026-12-31T22:01:19.575Z",
   "items": {
     "problem:1137": {
       "kind": "problem",
@@ -1419,6 +1419,17 @@
       "last_pushed_at": "2026-12-29T21:04:07.867Z",
       "language": "python",
       "lines": 6
+    },
+    "math:962": {
+      "kind": "math",
+      "id": "962",
+      "title": "Logarithm Basics for ML: Exponents, Rules and Log-Probabilities",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/962",
+      "path": "math/0962-logarithm-basics-for-ml-exponents-rules-and-log-probabilities",
+      "first_solved_at": "2026-12-31T22:01:18.423Z",
+      "last_pushed_at": "2026-12-31T22:01:18.423Z"
     }
   }
 }
